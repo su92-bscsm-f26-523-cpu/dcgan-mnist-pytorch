@@ -1,0 +1,15 @@
+# Deep Learning Framework (PyTorch)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Image Processing
+Pillow>=9.5.0
+
+# Plotting and Visualization (Loss curves aur generated images dekhne ke liye)
+matplotlib>=3.7.0
+
+# Progress Bar (Training ke dauran progress dekhne ke liye)
+tqdm>=4.65.0
